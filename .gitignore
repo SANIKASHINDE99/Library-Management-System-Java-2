@@ -1,0 +1,4 @@
+db.properties
+bin/
+*.class
+.vscode/
