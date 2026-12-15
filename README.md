@@ -17,7 +17,14 @@ The Library Management System is developed using Java Swing, JDBC, and MySQL. It
 - 🔍 Search Books
 - 🗄️ MySQL Database Integration
 
- 🛠️ Technologies Used
+  ## 🎯 Project Objectives
+
+- To streamline library operations through an efficient and centralized management system.
+- To maintain accurate records of books and student information.
+- To simplify book issuing, returning, and searching operations.
+- To ensure secure access and reliable data management using Java and MySQL.
+
+ ## 🛠️ Technologies Used
 
 - **Programming Language:** Java
 - **GUI:** Java Swing
@@ -49,19 +56,6 @@ LibraryManagementSystem/
 ├── .gitignore
 └── README.md
 ```
-
-## ⚙️ Installation and Setup
-
-1. Install JDK 21.
-2. Install MySQL Server and MySQL Workbench.
-3. Open the project in Visual Studio Code.
-4. Configure the MySQL database connection.
-5. Add MySQL Connector to the project.
-6. Run the application.
-
-## 🎯 Objective
-
-To provide a simple, user-friendly, and efficient system for managing library records and daily library operations.
 
 ## 👩‍💻 Developed By
 
