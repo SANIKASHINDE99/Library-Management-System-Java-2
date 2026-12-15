@@ -1,18 +1,71 @@
-## Getting Started
+# 📚 Library Management System
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+A Java-based desktop application designed to simplify and automate library management operations.
 
-## Folder Structure
+## 🚀 Project Overview
 
-The workspace contains two folders by default, where:
+The Library Management System is developed using Java Swing, JDBC, and MySQL. It provides an interactive graphical user interface for managing library activities efficiently through an Admin Login and Dashboard.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+# ✨ Features
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+- 🔐 Admin Login Authentication
+- 📊 Admin Dashboard
+- 📖 Book Management
+- 👨‍🎓 Student Management
+- 📤 Issue Books
+- 📥 Return Books
+- 🔍 Search Books
+- 🗄️ MySQL Database Integration
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+ 🛠️ Technologies Used
 
-## Dependency Management
+- **Programming Language:** Java
+- **GUI:** Java Swing
+- **Database:** MySQL
+- **Database Connectivity:** JDBC
+- **IDE:** Visual Studio Code
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## 📁 Project Structure
+
+```text
+LibraryManagementSystem/
+│
+├── src/
+│   ├── App.java
+│   ├── Book.java
+│   ├── BookDAO.java
+│   ├── BookManagement.java
+│   ├── Dashboard.java
+│   ├── Login.java
+│   ├── Student.java
+│   ├── StudentDAO.java
+│   ├── IssueBook.java
+│   ├── ReturnBook.java
+│   └── SearchBook.java
+│
+├── lib/
+│   └── MySQL Connector
+│
+├── .gitignore
+└── README.md
+```
+
+## ⚙️ Installation and Setup
+
+1. Install JDK 21.
+2. Install MySQL Server and MySQL Workbench.
+3. Open the project in Visual Studio Code.
+4. Configure the MySQL database connection.
+5. Add MySQL Connector to the project.
+6. Run the application.
+
+## 🎯 Objective
+
+To provide a simple, user-friendly, and efficient system for managing library records and daily library operations.
+
+## 👩‍💻 Developed By
+
+**Sanika Shinde**
+
+M.Sc. Computer Science
+
