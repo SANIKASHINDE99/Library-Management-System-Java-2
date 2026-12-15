@@ -68,4 +68,13 @@ To provide a simple, user-friendly, and efficient system for managing library re
 **Sanika Shinde**
 
 M.Sc. Computer Science
+## 📸 Project Screenshots
+
+### 🔐 Admin Login Page
+
+![Admin Login Page](<LOGIN PAGE.png>)
+
+### 📊 Admin Dashboard
+
+![Admin Dashboard](DASHBOARD.png)
 
